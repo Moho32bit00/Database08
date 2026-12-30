@@ -60,8 +60,12 @@
 //ON DrugAdministrationsIndexDemo (Patient_Id, DrugCode);
 //Go--Q5
 //----------------------------------------
-Create nonclustered index IX_PatientIndexDemo_Ward_Id
-on PatientIndexDemo(Ward_Id)
-Include (Patient_Name , DOB) ;
-Go--6
+//Create nonclustered index IX_PatientIndexDemo_Ward_Id
+//on PatientIndexDemo(Ward_Id)
+//Include (Patient_Name , DOB) ;
+//Go--6
+//----------------------------------------
+Create Unique Index UQ_ConsultantIndexDemo_ConsultantName
+On ConsultantIndexDemo(ConsultantName)
+Go--7
 ----------------------------------------
