@@ -85,6 +85,12 @@
 //Values (12, 'Dm23', '2020-02-02');
 //Go--9
 //----------------------------------------
-EXEC sp_helpindex 'dbo.Patients';
---10
+//EXEC sp_helpindex 'dbo.Patients';
+//--10
+//----------------------------------------
+SELECT OBJECT_NAME(object_id) AS TableName, name AS IndexName, type_desc AS IndexType
+FROM sys.indexes
+WHERE name IS NOT NULL
+ORDER BY TableName, IndexName;
+--11
 ----------------------------------------
