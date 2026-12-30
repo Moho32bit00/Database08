@@ -43,20 +43,25 @@
 //on ConsultantIndexDemo(salary)
 //--Q4
 //----------------------------------------
-Create table DrugAdministrationsIndexDemo(
-Nurse_ID int ,
-DrugCode int ,
-Patient_Id int ,
-Dosage varchar(50) ,
-[Date] date ,
-[Time]  time(7) 
-)
+//Create table DrugAdministrationsIndexDemo(
+//Nurse_ID int ,
+//DrugCode int ,
+//Patient_Id int ,
+//Dosage varchar(50) ,
+//[Date] date ,
+//[Time]  time(7) 
+//)
 
-insert into DrugAdministrationsIndexDemo 
-select da.NurseId , da.DrugCode , da.PatientId , da.Dosage , da.Dosage , da.Time
-from DrugAdministrations as da 
+//insert into DrugAdministrationsIndexDemo 
+//select da.NurseId , da.DrugCode , da.PatientId , da.Dosage , da.Dosage , da.Time
+//from DrugAdministrations as da 
 
-Create nonclustered index IX_DrugAdministrationsIndexDemo_Patient_Id_DrugCode
-ON DrugAdministrationsIndexDemo (Patient_Id, DrugCode);
-Go--Q5
+//Create nonclustered index IX_DrugAdministrationsIndexDemo_Patient_Id_DrugCode
+//ON DrugAdministrationsIndexDemo (Patient_Id, DrugCode);
+//Go--Q5
+//----------------------------------------
+Create nonclustered index IX_PatientIndexDemo_Ward_Id
+on PatientIndexDemo(Ward_Id)
+Include (Patient_Name , DOB) ;
+Go--6
 ----------------------------------------
