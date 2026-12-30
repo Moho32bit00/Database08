@@ -21,17 +21,21 @@
 
 //Go--1
 //----------------------------------------
-Create table ConsultantIndexDemo (
-ConsultantId int  ,
-ConsultantName varchar (50) ,
-Salary decimal (10 , 2) 
-)
+//Create table ConsultantIndexDemo (
+//ConsultantId int  ,
+//ConsultantName varchar (50) ,
+//Salary decimal (10 , 2) 
+//)
 
-insert into ConsultantIndexDemo
-select c.Id , c.Name , c.Salary
-from Consultants as c
+//insert into ConsultantIndexDemo
+//select c.Id , c.Name , c.Salary
+//from Consultants as c
 
-Create clustered index IX_ConsultantIndexDemo_ConsultantId
-on ConsultantIndexDemo(ConsultantId)
-Go--2
+//Create clustered index IX_ConsultantIndexDemo_ConsultantId
+//on ConsultantIndexDemo(ConsultantId)
+//Go--2
+//----------------------------------------
+Create nonclustered index IX_PatientIndexDemo_Ward_Id
+on PatientIndexDemo(Ward_Id)
+--3
 ----------------------------------------
