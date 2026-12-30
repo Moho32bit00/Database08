@@ -69,12 +69,19 @@
 //On ConsultantIndexDemo(ConsultantName)
 //Go--7
 //----------------------------------------
-Create Table PatientDrugAssignmentDemo(
-PatientId int ,
-DrugCode varchar (50) ,
-[StartDate] date 
-)
-Create unique index UQ_PatientDrugAssignmentDemo_PatientId_DrugCode
-on PatientDrugAssignmentDemo(PatientId, DrugCode) ;
-Go--8
+//Create Table PatientDrugAssignmentDemo(
+//PatientId int ,
+//DrugCode varchar (50) ,
+//[StartDate] date 
+//)
+//Create unique index UQ_PatientDrugAssignmentDemo_PatientId_DrugCode
+//on PatientDrugAssignmentDemo(PatientId, DrugCode) ;
+//Go--8
+//----------------------------------------
+insert into PatientDrugAssignmentDemo(PatientId, DrugCode, [StartDate])
+Values (12 , 'Dm23' , '2002-02-02');
+Go
+insert into  PatientDrugAssignmentDemo (PatientId, DrugCode, [StartDate])
+Values (12, 'Dm23', '2020-02-02');
+Go--9
 ----------------------------------------
