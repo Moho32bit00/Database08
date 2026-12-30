@@ -65,7 +65,16 @@
 //Include (Patient_Name , DOB) ;
 //Go--6
 //----------------------------------------
-Create Unique Index UQ_ConsultantIndexDemo_ConsultantName
-On ConsultantIndexDemo(ConsultantName)
-Go--7
+//Create Unique Index UQ_ConsultantIndexDemo_ConsultantName
+//On ConsultantIndexDemo(ConsultantName)
+//Go--7
+//----------------------------------------
+Create Table PatientDrugAssignmentDemo(
+PatientId int ,
+DrugCode varchar (50) ,
+[StartDate] date 
+)
+Create unique index UQ_PatientDrugAssignmentDemo_PatientId_DrugCode
+on PatientDrugAssignmentDemo(PatientId, DrugCode) ;
+Go--8
 ----------------------------------------
