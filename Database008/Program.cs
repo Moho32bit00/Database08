@@ -78,10 +78,13 @@
 //on PatientDrugAssignmentDemo(PatientId, DrugCode) ;
 //Go--8
 //----------------------------------------
-insert into PatientDrugAssignmentDemo(PatientId, DrugCode, [StartDate])
-Values (12 , 'Dm23' , '2002-02-02');
-Go
-insert into  PatientDrugAssignmentDemo (PatientId, DrugCode, [StartDate])
-Values (12, 'Dm23', '2020-02-02');
-Go--9
+//insert into PatientDrugAssignmentDemo(PatientId, DrugCode, [StartDate])
+//Values (12 , 'Dm23' , '2002-02-02');
+//Go
+//insert into  PatientDrugAssignmentDemo (PatientId, DrugCode, [StartDate])
+//Values (12, 'Dm23', '2020-02-02');
+//Go--9
+//----------------------------------------
+EXEC sp_helpindex 'dbo.Patients';
+--10
 ----------------------------------------
