@@ -94,6 +94,10 @@
 //ORDER BY TableName, IndexName;
 //--11
 //----------------------------------------
-drop index IX_ConsultantIndexDemo_Salary on ConsultantIndexDemo;
---12
+//drop index IX_ConsultantIndexDemo_Salary on ConsultantIndexDemo;
+//--12
+//----------------------------------------
+create nonclustered index  IX_Patients_WardId_DOB
+on Patients (WardId, DOB);
+--13
 ----------------------------------------
