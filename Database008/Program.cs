@@ -35,7 +35,11 @@
 //on ConsultantIndexDemo(ConsultantId)
 //Go--2
 //----------------------------------------
-Create nonclustered index IX_PatientIndexDemo_Ward_Id
-on PatientIndexDemo(Ward_Id)
---3
+//Create nonclustered index IX_PatientIndexDemo_Ward_Id
+//on PatientIndexDemo(Ward_Id)
+//--3
+//----------------------------------------
+Create nonclustered index IX_ConsultantIndexDemo_Salary
+on ConsultantIndexDemo(salary)
+--Q4
 ----------------------------------------
