@@ -88,9 +88,12 @@
 //EXEC sp_helpindex 'dbo.Patients';
 //--10
 //----------------------------------------
-SELECT OBJECT_NAME(object_id) AS TableName, name AS IndexName, type_desc AS IndexType
-FROM sys.indexes
-WHERE name IS NOT NULL
-ORDER BY TableName, IndexName;
---11
+//SELECT OBJECT_NAME(object_id) AS TableName, name AS IndexName, type_desc AS IndexType
+//FROM sys.indexes
+//WHERE name IS NOT NULL
+//ORDER BY TableName, IndexName;
+//--11
+//----------------------------------------
+drop index IX_ConsultantIndexDemo_Salary on ConsultantIndexDemo;
+--12
 ----------------------------------------
