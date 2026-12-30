@@ -97,7 +97,12 @@
 //drop index IX_ConsultantIndexDemo_Salary on ConsultantIndexDemo;
 //--12
 //----------------------------------------
-create nonclustered index  IX_Patients_WardId_DOB
-on Patients (WardId, DOB);
---13
+//create nonclustered index  IX_Patients_WardId_DOB
+//on Patients (WardId, DOB);
+//--13
+//----------------------------------------
+Create nonclustered index IX_DrugAdministrations_PatientId_DATE
+on  DrugAdministrations (PatientId, [DATE])
+include (DrugCode, Dosage);
+--14
 ----------------------------------------
