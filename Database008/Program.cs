@@ -1,23 +1,37 @@
-﻿USE Hospital;
-Go
-----------------------------------------
-Create table PatientIndexDemo (
-Patient_Id int ,
-Patient_Name varchar (50) ,
-DOB date ,
-Ward_Id int 
+﻿//USE Hospital;
+//Go
+//----------------------------------------
+//Create table PatientIndexDemo (
+//Patient_Id int ,
+//Patient_Name varchar (50) ,
+//DOB date ,
+//Ward_Id int 
+//)
+
+
+//insert into PatientIndexDemo 
+//select P.Id , P.Name , P.DOB , P.WardId
+//from Patients as p
+
+
+
+//Create Clustered index IX_PatientIndexDemo_Patient_Id
+//on PatientIndexDemo (Patient_Id )
+
+
+//Go--1
+//----------------------------------------
+Create table ConsultantIndexDemo (
+ConsultantId int  ,
+ConsultantName varchar (50) ,
+Salary decimal (10 , 2) 
 )
 
+insert into ConsultantIndexDemo
+select c.Id , c.Name , c.Salary
+from Consultants as c
 
-insert into PatientIndexDemo 
-select P.Id , P.Name , P.DOB , P.WardId
-from Patients as p
-
-
-
-Create Clustered index IX_PatientIndexDemo_Patient_Id
-on PatientIndexDemo (Patient_Id )
-
-
-Go--1
+Create clustered index IX_ConsultantIndexDemo_ConsultantId
+on ConsultantIndexDemo(ConsultantId)
+Go--2
 ----------------------------------------
